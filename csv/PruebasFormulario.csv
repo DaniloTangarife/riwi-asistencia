@@ -1,0 +1,6 @@
+Fecha captura,CoderID,SesionID,Estado,RegistroID,Resultado
+18/12/2026 1:26:57,C001,S001,Presente,R0001,OK: registro actualizado sin duplicar
+18/12/2026 1:26:59,C002,S001,Presente,R0002,OK: registro actualizado sin duplicar
+18/12/2026 1:27:04,C003,S001,Presente,R0003,OK: registro actualizado sin duplicar
+18/12/2026 1:27:07,C004,S001,Excusa,R0004,OK: registro actualizado sin duplicar
+18/12/2026 1:27:11,C005,S001,Presente,R0005,OK: registro actualizado sin duplicar
