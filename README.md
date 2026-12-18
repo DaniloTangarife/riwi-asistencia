@@ -1,18 +1,22 @@
-# Riwi Asistencia — Danilo Tangarife
-Trayecto 2 · Análisis de Datos · Semanas 1 y 2
+# Riwi Asistencia
 
-## Enlaces de entrega
-- [Google Sheets — base, KPIs y pruebas](https://docs.google.com/spreadsheets/d/10cpvGpHclLXI6Nbidt_JWUh786-E6YW7tqxvdrJcFgc/edit)
-- [Google Forms — registro de asistencia](https://docs.google.com/forms/d/e/1FAIpQLSfkCIN5IQj7A--ucgwNFtIe0VYlZ78FsSpGQMyR3QiQdb6Zyg/viewform)
-- [Data Studio — RIWI Asistencia | Dashboard T2](https://datastudio.google.com/reporting/d4e6d9d6-283d-4cef-97ec-d7237e659822/page/page_12345)
-- [Apps Script — código de integración](https://script.google.com/u/0/home/projects/1gLXPxE1uhtDzK2x3VzIyq1aJyUoV-GiwiNr-5ezfFBqHqFtOKM2SZMQs/edit)
-- [Fuente de la práctica](https://moodle.riwi.io/mod/page/view.php?id=7906)
-- [Entregable 1](https://moodle.riwi.io/mod/assign/view.php?id=7914)
-- [Entregable 2](https://moodle.riwi.io/mod/assign/view.php?id=7915)
+**Autor:** Danilo Tangarife Bustamante  
+**Clan:** Turing  
+**Cohorte:** 8+ · Desarrollo de Software — MED  
+**Trayecto:** 2 · Análisis de Datos · Semanas 1 y 2
 
-Los enlaces de Google Sheets y Data Studio son los entregables principales; los archivos locales son respaldos. Antes de entregar, concede acceso de lector al evaluador autorizado y comprueba que pueda abrir ambos enlaces. No se han publicado en GitHub ni enviado a Moodle desde este trabajo.
+## Enlaces del proyecto
 
-**Datos de práctica:** todos los registros son simulados; no hay información personal real.
+- [Repositorio de GitHub](https://github.com/DaniloTangarife/riwi-asistencia.git)
+- [Semana 1 — Google Sheets: base de datos, KPIs y pruebas](https://docs.google.com/spreadsheets/d/10cpvGpHclLXI6Nbidt_JWUh786-E6YW7tqxvdrJcFgc/edit)
+- [Google Forms — Registro de asistencia](https://docs.google.com/forms/d/e/1FAIpQLSfkCIN5IQj7A--ucgwNFtIe0VYlZ78FsSpGQMyR3QiQdb6Zyg/viewform)
+- [Semana 2 — Data Studio: dashboard de asistencia](https://datastudio.google.com/reporting/d4e6d9d6-283d-4cef-97ec-d7237e659822/page/page_12345)
+
+## Descripción
+
+Proyecto de análisis de datos para registrar la asistencia de coders, calcular indicadores de asistencia y puntualidad e identificar casos que requieren seguimiento. Integra Google Sheets, Google Forms y Looker Studio (Data Studio).
+
+**Datos de práctica:** los registros de asistencia y los nombres de los coders de la base son simulados; no contienen información personal real.
 
 ## Preguntas de negocio
 1. ¿Qué clan tiene menor porcentaje de asistencia?
@@ -83,23 +87,5 @@ Las métricas de asistencia y puntualidad usan el promedio de las banderas binar
 ## Archivos del repositorio
 - README.md: documentación y enlaces principales.
 - Riwi_Asistencia_BD_Danilo.xlsx: respaldo inicial de la base y fórmulas; los datos coinciden con los de la hoja nativa. Las pestañas de respuestas, validaciones nativas, tabla dinámica y pruebas están en Google Sheets.
-- Configurar_Sheets.gs: plantilla de reconstrucción de la hoja y captura. El proyecto Apps Script enlazado es la versión activa; no ejecutar de nuevo sobre la hoja ya configurada.
+- Configurar_Sheets.gs: respaldo técnico opcional de la automatización y configuración de la captura de asistencia. La integración activa ya está configurada en Google Sheets; no requiere ejecutar nuevamente este script.
 - csv/: datos sin credenciales, más evidencia de pruebas del formulario.
-
-## Entrega en GitHub y Moodle
-1. Descomprime el ZIP en una carpeta llamada riwi-asistencia.
-2. Crea un repositorio vacío con ese nombre en GitHub, sin inicializar README.
-3. Abre una terminal dentro de la carpeta y ejecuta:
-
-```bash
-git init -b main
-git add .
-git commit -m "feat: Riwi Asistencia semanas 1 y 2"
-git remote add origin https://github.com/DaniloTangarife/riwi-asistencia.git
-git push -u origin main
-```
-
-4. Verifica el acceso de lectura de Google Sheets y Data Studio con el evaluador; puedes usar el ZIP de esta entrega, que contiene los enlaces en este README.
-5. Entrega en Moodle el repositorio y ZIP de acuerdo con los campos solicitados.
-
-No se incluye PDF del dashboard: el enlace nativo interactivo es la evidencia principal.
